@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/veiculo_frotas-mcp",
+  "title": "Veículos do Proprietário",
+  "description": "Lists the vehicles linked to a CPF or CNPJ nationwide, from the document provided. Platform-hosted, ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/veiculo_frotas-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_veiculo_frotas"
+    }
+  ]
+}
